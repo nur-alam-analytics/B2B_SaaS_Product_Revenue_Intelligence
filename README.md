@@ -1,2 +1,11 @@
-# B2B_SaaS_Product_Revenue_Intelligence
-End-to-end B2B SaaS analytics project using SQL Server, Python and Power BI, covering customer acquisition, product activation, subscription revenue, retention and business intelligence with synthetic data.
+# B2B SaaS Product Revenue Intelligence
+
+An independent portfolio case study exploring B2B SaaS acquisition, product activation, subscription revenue, retention and business intelligence using synthetic data.
+
+The implementation files are currently stored in the imported project folder:
+
+**[Open the project folder](B2B_SaaS_Product_Revenue_Intelligence/)**
+
+The project is separate from the primary e-commerce consulting focus and is presented as a technical portfolio exercise, not a paid client engagement.
+
+Main portfolio: https://nur-alam-analytics.github.io/
