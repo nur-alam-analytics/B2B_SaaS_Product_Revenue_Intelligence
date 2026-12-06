@@ -4,7 +4,7 @@ An independent portfolio case study exploring B2B SaaS acquisition, product acti
 
 The implementation files are currently stored in the imported project folder:
 
-**[Open the project folder](B2B_SaaS_Product_Revenue_Intelligence/)**
+**[Open the project folder](B2B_SaaS_Product_Revenue_Intelligence/B2B_SaaS_Product_Revenue_Intelligence/README.md)**
 
 The project is separate from the primary e-commerce consulting focus and is presented as a technical portfolio exercise, not a paid client engagement.
 
